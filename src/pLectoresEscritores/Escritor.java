@@ -1,7 +1,9 @@
 package pLectoresEscritores;
 
-public class Escritor extends Thread{
+import java.util.Random;
 
+public class Escritor extends Thread{
+    private static Random r = new Random();
     private Gestor gestor;
     private int id;
 
@@ -12,9 +14,11 @@ public class Escritor extends Thread{
     public void run() {
         while(true){
             try {
-                gestor.openL(id);
+                gestor.openE(id);
+                Thread.sleep(r.nextInt(200));
                 //leyendo
-                gestor.closeL(id);
+                gestor.closeE(id);
+                Thread.sleep(r.nextInt(300));
             } catch (InterruptedException e) {
                 throw new RuntimeException(e);
             }

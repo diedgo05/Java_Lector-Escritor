@@ -5,7 +5,7 @@ import pLectoresEscritores.Lector;
 public class Main {
     public static void main(String[] args) {
         Gestor gestor = new Gestor();
-        Escritor[] esc = new Escritor[2];
+        Escritor[] esc = new Escritor[5];
         Lector[] lec = new Lector[10];
 
         for (int i = 0; i< esc.length; i++) {
